@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ClassicHome — Cửa hàng đồ gia dụng cao cấp phong cách cổ điển. Khám phá bộ sưu tập nội thất, nhà bếp, trang trí sang trọng.">
+  <title>ClassicHome — Đồ Gia Dụng Cao Cấp</title>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+
+  <!-- Favicon (emoji-based for demo) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>">
+</head>
+<body>
+
+  <!-- ═══════════ HEADER ═══════════ -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <!-- Logo -->
+      <a href="index.html" class="logo" id="logo-link">
+        <span class="logo-icon">🏛️</span>
+        <span class="logo-text">Classic<span>Home</span></span>
+      </a>
+
+      <!-- Navigation -->
+      <nav class="main-nav" id="main-nav">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active" data-i18n="nav_home">Trang Chủ</a></li>
+          <li><a href="products.html" data-i18n="nav_products">Sản Phẩm</a></li>
+          <li><a href="#about" data-i18n="nav_about">Giới Thiệu</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Liên Hệ</a></li>
+        </ul>
+      </nav>
+
+      <!-- Actions -->
+      <div class="header-actions">
+        <!-- Search -->
+        <div class="search-bar" id="search-bar">
+          <input type="text" data-i18n="search_placeholder" placeholder="Tìm kiếm sản phẩm..." id="search-input">
+          <button id="search-btn" aria-label="Search">🔍</button>
+        </div>
+
+        <!-- Cart -->
+        <a href="cart.html" class="cart-icon" id="cart-link" aria-label="Cart">
+          🛒
+          <span class="cart-count" id="cart-count" style="display:none;">0</span>
+        </a>
+
+        <!-- Language Selector -->
+        <div class="lang-selector" id="lang-selector">
+          <button class="lang-btn" id="lang-btn" aria-label="Select language">
+            <span class="lang-btn-label">🇻🇳 VI</span>
+            <span>▾</span>
+          </button>
+          <div class="lang-dropdown" id="lang-dropdown">
+            <button class="lang-option active" data-lang="vi">🇻🇳 Tiếng Việt</button>
+            <button class="lang-option" data-lang="en">🇬🇧 English</button>
+            <button class="lang-option" data-lang="ja">🇯🇵 日本語</button>
+          </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════════ HERO SECTION ═══════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="assets/images/hero-bg.webp" alt="Classic Home Interior" id="hero-image">
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-label" data-i18n="hero_label">✦ Đồ Gia Dụng Cao Cấp</span>
+        <h1>
+          <span data-i18n="hero_title_1">Nâng Tầm</span><br>
+          <span class="highlight" data-i18n="hero_title_2">Không Gian Sống</span><br>
+          <span data-i18n="hero_title_3">Của Bạn</span>
+        </h1>
+        <p class="hero-description" data-i18n="hero_description">
+          Khám phá bộ sưu tập đồ gia dụng tinh tuyển với thiết kế cổ điển, chất liệu thượng hạng — mang đến vẻ đẹp vượt thời gian cho mọi góc nhà.
+        </p>
+        <div class="hero-buttons">
+          <a href="products.html" class="btn btn-primary" data-i18n="hero_btn_shop">Khám Phá Ngay</a>
+          <a href="#featured" class="btn btn-outline" data-i18n="hero_btn_collection">Bộ Sưu Tập Mới</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-number">500+</div>
+            <div class="hero-stat-label" data-i18n="stat_products">Sản phẩm</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number">12K+</div>
+            <div class="hero-stat-label" data-i18n="stat_customers">Khách hàng</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number">15+</div>
+            <div class="hero-stat-label" data-i18n="stat_years">Năm kinh nghiệm</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CATEGORIES SECTION ═══════════ -->
+  <section class="section" id="categories">
+    <div class="container">
+      <div class="section-heading animate-on-scroll">
+        <h2 data-i18n="section_categories_title">Danh Mục Sản Phẩm</h2>
+        <p data-i18n="section_categories_desc">Khám phá các danh mục đồ gia dụng được tuyển chọn kỹ lưỡng</p>
+      </div>
+      <div class="categories-grid" id="categories-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ DIVIDER ═══════════ -->
+  <div class="container">
+    <div class="divider">
+      <span class="divider-icon">✦</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ FEATURED PRODUCTS ═══════════ -->
+  <section class="section" id="featured">
+    <div class="container">
+      <div class="section-heading animate-on-scroll">
+        <h2 data-i18n="section_featured_title">Sản Phẩm Nổi Bật</h2>
+        <p data-i18n="section_featured_desc">Những sản phẩm được yêu thích nhất bởi khách hàng của chúng tôi</p>
+      </div>
+      <div class="products-grid" id="featured-grid">
+        <!-- Rendered by JS -->
+      </div>
+      <div style="text-align:center; margin-top: var(--space-3xl);">
+        <a href="products.html" class="btn btn-outline" data-i18n="btn_view_all">Xem Tất Cả</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-icon">🏛️</span>
+            <span class="logo-text">Classic<span>Home</span></span>
+          </a>
+          <p data-i18n="footer_desc">
+            Mang đến vẻ đẹp cổ điển và sự tinh tế cho mọi không gian sống. Chúng tôi tuyển chọn những sản phẩm gia dụng chất lượng cao nhất.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4 data-i18n="footer_links">Liên Kết</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="nav_home">Trang Chủ</a></li>
+            <li><a href="products.html" data-i18n="nav_products">Sản Phẩm</a></li>
+            <li><a href="#about" data-i18n="nav_about">Giới Thiệu</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">Liên Hệ</a></li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div class="footer-col">
+          <h4 data-i18n="footer_support">Hỗ Trợ</h4>
+          <ul>
+            <li><a href="#" data-i18n="footer_faq">Câu hỏi thường gặp</a></li>
+            <li><a href="#" data-i18n="footer_shipping">Chính sách giao hàng</a></li>
+            <li><a href="#" data-i18n="footer_returns">Đổi trả & Hoàn tiền</a></li>
+            <li><a href="#" data-i18n="footer_privacy">Chính sách bảo mật</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-col">
+          <h4 data-i18n="footer_newsletter">Bản Tin</h4>
+          <p data-i18n="footer_newsletter_desc" style="font-size: 0.85rem; margin-bottom: var(--space-md);">
+            Đăng ký để nhận thông tin ưu đãi mới nhất
+          </p>
+          <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault();">
+            <input type="email" data-i18n="footer_email_placeholder" placeholder="Email của bạn..." id="newsletter-email" required>
+            <button type="submit" aria-label="Subscribe">→</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="footer-bottom">
+        <p data-i18n="footer_copyright">© 2026 ClassicHome. Bảo lưu mọi quyền.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="Pinterest">P</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top-btn" id="scroll-top" aria-label="Scroll to top">↑</button>
+
+  <!-- ═══════════ SCRIPTS ═══════════ -->
+  <script src="js/i18n.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+
+  <!-- Homepage-specific rendering -->
+  <script>
+    /* ─── Render Categories ─── */
+    function renderCategories() {
+      const grid = document.getElementById('categories-grid');
+      if (!grid) return;
+      grid.innerHTML = CATEGORIES.map((cat, index) => `
+        <a href="products.html?cat=${cat.id}" class="category-card animate-on-scroll" style="animation-delay: ${index * 0.1}s" id="category-${cat.id}">
+          <img src="assets/images/cat-${cat.id}.webp" alt="${I18n.t(cat.i18nKey)}" class="category-card-bg"
+               onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg, var(--color-surface), var(--color-bg-darker)'">
+          <div class="category-card-overlay">
+            <span class="category-card-icon">${cat.icon}</span>
+            <h3 class="category-card-title">${I18n.t(cat.i18nKey)}</h3>
+            <span class="category-card-count">${cat.count} ${I18n.t('cat_items')}</span>
+          </div>
+        </a>
+      `).join('');
+
+      // Re-observe for scroll animation
+      ScrollEffects.bindScrollReveal();
+    }
+
+    /* ─── Render Featured Products ─── */
+    function renderFeaturedProducts() {
+      const grid = document.getElementById('featured-grid');
+      if (!grid) return;
+      const featured = getFeaturedProducts();
+      grid.innerHTML = featured.map((product, index) => {
+        const badge = getBadgeText(product.badge);
+        const name = getProductName(product);
+        const catLabel = CATEGORIES.find(c => c.id === product.category);
+
+        return `
+          <div class="product-card animate-on-scroll" style="animation-delay: ${index * 0.08}s" id="product-card-${product.id}">
+            <div class="product-card-image">
+              <img src="${product.image}" alt="${name}"
+                   onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 400%22><rect fill=%22%23232338%22 width=%22400%22 height=%22400%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-size=%2260%22>${catLabel ? catLabel.icon : '📦'}</text></svg>'">
+              ${badge ? `<span class="product-card-badge">${badge}</span>` : ''}
+              <div class="product-card-actions">
+                <button class="product-card-action-btn" onclick="event.stopPropagation(); Cart.add(${product.id})" title="${I18n.t('btn_add_to_cart')}" aria-label="Add to cart">🛒</button>
+                <button class="product-card-action-btn" onclick="event.stopPropagation();" title="Wishlist" aria-label="Add to wishlist">♡</button>
+              </div>
+            </div>
+            <div class="product-card-info">
+              <span class="product-card-category">${catLabel ? I18n.t(catLabel.i18nKey) : ''}</span>
+              <h4 class="product-card-title">${name}</h4>
+              <div class="product-card-price">
+                <span class="current-price">${I18n.formatPrice(product.price)}</span>
+                ${product.originalPrice ? `<span class="original-price">${I18n.formatPrice(product.originalPrice)}</span>` : ''}
+              </div>
+              <div class="product-card-rating">
+                ${'★'.repeat(Math.floor(product.rating))}${product.rating % 1 >= 0.5 ? '½' : ''}
+                <span class="rating-count">(${product.reviewCount} ${I18n.t('reviews')})</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Re-observe for scroll animation
+      ScrollEffects.bindScrollReveal();
+    }
+
+    /* ─── Initial Render ─── */
+    document.addEventListener('DOMContentLoaded', () => {
+      renderCategories();
+      renderFeaturedProducts();
+    });
+  </script>
+
+</body>
+</html>

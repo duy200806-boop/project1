@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi Tiết Sản Phẩm — ClassicHome</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/product-detail.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo"><span class="logo-icon">🏛️</span><span class="logo-text">Classic<span>Home</span></span></a>
+      <nav class="main-nav" id="main-nav">
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="nav_home">Trang Chủ</a></li>
+          <li><a href="products.html" data-i18n="nav_products">Sản Phẩm</a></li>
+          <li><a href="#about" data-i18n="nav_about">Giới Thiệu</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Liên Hệ</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="cart.html" class="cart-icon">🛒<span class="cart-count" style="display:none;">0</span></a>
+        <div class="lang-selector">
+          <button class="lang-btn"><span class="lang-btn-label">🇻🇳 VI</span> <span>▾</span></button>
+          <div class="lang-dropdown">
+            <button class="lang-option active" data-lang="vi">🇻🇳 Tiếng Việt</button>
+            <button class="lang-option" data-lang="en">🇬🇧 English</button>
+            <button class="lang-option" data-lang="ja">🇯🇵 日本語</button>
+          </div>
+        </div>
+        <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="detail-page" id="detail-page">
+    <div class="container">
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb" id="breadcrumb">
+        <a href="index.html" data-i18n="nav_home">Trang Chủ</a>
+        <span class="sep">›</span>
+        <a href="products.html" data-i18n="nav_products">Sản Phẩm</a>
+        <span class="sep">›</span>
+        <span class="current" id="breadcrumb-product">...</span>
+      </nav>
+
+      <div class="detail-layout" id="detail-layout">
+        <!-- Image Gallery -->
+        <div class="detail-gallery">
+          <div class="gallery-main">
+            <img id="gallery-main-img" src="" alt="Product">
+          </div>
+        </div>
+
+        <!-- Product Info -->
+        <div class="detail-info" id="detail-info">
+          <span class="detail-category" id="detail-category"></span>
+          <h1 class="detail-title" id="detail-title"></h1>
+
+          <div class="detail-rating" id="detail-rating"></div>
+
+          <div class="detail-price" id="detail-price"></div>
+
+          <p class="detail-description" id="detail-description"></p>
+
+          <!-- Quantity & Add to Cart -->
+          <div class="detail-actions">
+            <div class="qty-selector">
+              <button class="qty-btn" id="qty-minus">−</button>
+              <input type="number" id="qty-input" value="1" min="1" max="99">
+              <button class="qty-btn" id="qty-plus">+</button>
+            </div>
+            <button class="btn btn-primary" id="add-to-cart-btn" data-i18n="btn_add_to_cart">Thêm vào giỏ</button>
+          </div>
+
+          <!-- Tabs -->
+          <div class="detail-tabs">
+            <div class="tab-buttons">
+              <button class="tab-btn active" data-tab="specs" id="tab-specs-btn">📋 Thông số</button>
+              <button class="tab-btn" data-tab="reviews" id="tab-reviews-btn">⭐ Đánh giá</button>
+            </div>
+            <div class="tab-content active" id="tab-specs">
+              <table class="specs-table" id="specs-table"></table>
+            </div>
+            <div class="tab-content" id="tab-reviews">
+              <div id="reviews-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Related Products -->
+      <section class="section" id="related-section">
+        <div class="section-heading">
+          <h2>Sản Phẩm Liên Quan</h2>
+        </div>
+        <div class="products-grid" id="related-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p data-i18n="footer_copyright">© 2026 ClassicHome. Bảo lưu mọi quyền.</p>
+        <div class="footer-socials">
+          <a href="#">f</a><a href="#">ig</a><a href="#">𝕏</a><a href="#">P</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top-btn" id="scroll-top" aria-label="Scroll to top">↑</button>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/product-detail.js"></script>
+</body>
+</html>
